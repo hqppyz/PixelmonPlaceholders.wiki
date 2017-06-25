@@ -49,24 +49,24 @@ Replace <prefix> with `%trainer_team_*SLOT*`
 |<prefix>_exp%|The total exp|
 |<prefix>_level%|The level|
 |<prefix>_exptolevelup%|The exp needed to reach the next level|
-|<prefix>_stats_hp|The HP|
-|<prefix>_stats_atk|The Attack|
-|<prefix>_stats_def|The Defence|
-|<prefix>_stats_spa|The Special Attack|
-|<prefix>_stats_spd|The Special Defence|
-|<prefix>_stats_spe|The Speed|
-|<prefix>_stats_ivs_hp|The HP IVs|
-|<prefix>_stats_ivs_atk|The Attack IVs
-|<prefix>_stats_ivs_def|The Defence IVs|
-|<prefix>_stats_ivs_spa|The Special Attack IVs|
-|<prefix>_stats_ivs_spd|The Special Defence IVs|
-|<prefix>_stats_ivs_spe|The Speed IVs|
-|<prefix>_stats_evs_hp|The HP EVs|
-|<prefix>_stats_evs_atk|The Attack EVs|
-|<prefix>_stats_evs_def|The Defence EVs|
-|<prefix>_stats_evs_spa|The Special Attack EVs|
-|<prefix>_stats_evs_spd|The Special Defence EVs|
-|<prefix>_stats_evs_spe|The Speed EVs|
+|<prefix>_stats_hp%|The HP|
+|<prefix>_stats_atk%|The Attack|
+|<prefix>_stats_def%|The Defence|
+|<prefix>_stats_spa%|The Special Attack|
+|<prefix>_stats_spd%|The Special Defence|
+|<prefix>_stats_spe%|The Speed|
+|<prefix>_stats_ivs_hp%|The HP IVs|
+|<prefix>_stats_ivs_atk%|The Attack IVs
+|<prefix>_stats_ivs_def%|The Defence IVs|
+|<prefix>_stats_ivs_spa%|The Special Attack IVs|
+|<prefix>_stats_ivs_spd%|The Special Defence IVs|
+|<prefix>_stats_ivs_spe%|The Speed IVs|
+|<prefix>_stats_evs_hp%|The HP EVs|
+|<prefix>_stats_evs_atk%|The Attack EVs|
+|<prefix>_stats_evs_def%|The Defence EVs|
+|<prefix>_stats_evs_spa%|The Special Attack EVs|
+|<prefix>_stats_evs_spd%|The Special Defence EVs|
+|<prefix>_stats_evs_spe%|The Speed EVs|
 |<prefix>_helditem%|The held item|
 |<prefix>_pos_x%|The X position|
 |<prefix>_pos_y%|The Y position|
