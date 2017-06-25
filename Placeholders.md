@@ -18,13 +18,13 @@ Replace <prefix> with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |<prefix>_rarity_day%|The chance for the pixelmon to spawn during the day|
 |<prefix>_rarity_night%|The chance for the pixelmon to spawn during the night|
 |<prefix>_rarity_dawndusk%|The chance for the pixelmon to spawn during the dawn dusk|
-|<prefix>_postevolutions%|The evolutions. This is a [list](listlink)|
-|<prefix>_preevolutions%|The preevolutions. This is a [list](listlink)|
-|<prefix>_evolutions%|Union of the evolutions and the preevolutions. This is a [list](listlink)|
+|<prefix>_postevolutions%|The evolutions. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
+|<prefix>_preevolutions%|The preevolutions. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
+|<prefix>_evolutions%|Union of the evolutions and the preevolutions. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 |<prefix>_ability_1%|The first ability|
 |<prefix>_ability_2%|The second ability|
 |<prefix>_ability_H%|The hidden ability|
-|<prefix>_abilities%|All the abilities. This is a [list](listlink)|
+|<prefix>_abilities%|All the abilities. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 
 Specific Player info
 ---
@@ -71,7 +71,7 @@ Replace <prefix> with `%trainer_team_*SLOT*`
 |<prefix>_pos_x%|The X position|
 |<prefix>_pos_y%|The Y position|
 |<prefix>_pos_z%|The Z position|
-|<prefix>_moveset%|All the attacks. This is a [list](listlink)|
+|<prefix>_moveset%|All the attacks. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 |<prefix>_moveset_1%|The first attack|
 |<prefix>_moveset_2%|The second attack|
 |<prefix>_moveset_3%|The third attack|
