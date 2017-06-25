@@ -1,2 +1,2 @@
 Welcome to the PixelmonPlaceholders wiki!
-You can find the placeholders [here](waitaminute).
+<br>You can find the placeholders [here](waitaminute).
