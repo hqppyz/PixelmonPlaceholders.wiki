@@ -25,9 +25,25 @@ Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |`<prefix>_ability_2%`|The second ability|
 |`<prefix>_ability_H%`|The hidden ability|
 |`<prefix>_abilities%`|All the abilities. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
-|`<prefix>_%`||
-|`<prefix>_%`||
-|`<prefix>_%`||
+|`<prefix>_biomes%`|The biomes where the pixelmon can spawn. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
+|`<prefix>_spawnlocations%`|The locations where the pixelmon can spawn. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
+|`<prefix>_evolutiontype%`|The type of the evolution<br>Example: Level, Trade, Friendship|
+|`<prefix>_evolution_bystone_stone%`|The stone needed to evolve|
+|`<prefix>_evolution_bystone_specificgender%`|If the evolution through the stone is restricted to a gender|
+|`<prefix>_evolution_bystone_gender%`|The gender (if any) the evolution is restricted to|
+|`<prefix>_evolution_friendship_specifictime%`|If the evolution through friendship is restricted to a specific time|
+|`<prefix>_evolution_friendship_time%`|The time (if any) the evolution is restricted to.<br>Example: Day, Night|
+|`<prefix>_evolution_level_specificlevel%`|If the evolution needs a minimum level|
+|`<prefix>_evolution_level_level%`|The minimum level (if any) the evolution is restricted to|
+|`<prefix>_evolution_level_specificbiomes%`|If the evolution by levelling up is restricted to specific biomes|
+|`<prefix>_evolution_level_biomes%`|The biomes (if any) the evolution is restricted to. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
+|`<prefix>_evolution_level_specificgender%`|If the evolution by levelling up is restricted to a gender|
+|`<prefix>_evolution_level_gender%`|The gender (if any) the evolution is restricted to|
+|`<prefix>_evolution_move%`|The move needed to evolve (if any)|
+|`<prefix>_evolution_proximity_rock%`|The rock needed to be in proximity for the pixelmon to evolve (if any)|
+|`<prefix>_evolution_proximity_biomes%`|The biomes in which the rock needs to be|
+|`<prefix>_evolution_trade_specificitem%`|If the evolution by trading needs the pixelmon to hold a specific item|
+|`<prefix>_evolution_trade_item%`|The item (if any) needed to be hold by the pixelmon|
 
 Specific Player info
 ---
