@@ -44,6 +44,25 @@ Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |`<prefix>_evolution_proximity_biomes%`|The biomes in which the rock needs to be|
 |`<prefix>_evolution_trade_specificitem%`|If the evolution by trading needs the pixelmon to hold a specific item|
 |`<prefix>_evolution_trade_item%`|The item (if any) needed to be hold by the pixelmon|
+|`<prefix>_type%`|The type of the pixelmon.<br>Example: Ground, Ice, Water|
+|`<prefix>_basestats_hp%`|The base HP|
+|`<prefix>_basestats_atk%`|The base Attack|
+|`<prefix>_basestats_def%`|The base Defence|
+|`<prefix>_basestats_spa%`|The base Special Attack|
+|`<prefix>_basestats_spd%`|The base Special Defence|
+|`<prefix>_basestats_spe%`|The base Speed|
+|`<prefix>_basestats_yield_hp%`|The yield's HP. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield)|
+|`<prefix>_basestats_yield_atk%`|The yield's Attack. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield)|
+|`<prefix>_basestats_yield_def%`|The yield's Defence. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield)|
+|`<prefix>_basestats_yield_spa%`|The yield's Special Attack. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield)|
+|`<prefix>_basestats_yield_spd%`|The yield's Special Defence. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield)|
+|`<prefix>_basestats_yield_spe%`|The yield's Speed. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield)|
+|`<prefix>_basestats_yield_total%`|The yield's total. For more info read [here](http://pixelmonmod.com/wiki/index.php?title=EV_yield).<br>Warning: Might change later to another placeholder|
+|`<prefix>_drops_main%`|Main drops of the pixelmon|
+|`<prefix>_drops_rare%`|Rare drops of the pixelmon|
+|`<prefix>_drops_optional1%`|First optional drops of the pixelmon|
+|`<prefix>_drops_optional2%`|Second optional drops of the pixelmon|
+|`<prefix>_egggroup%`|The egg groups of the pixelmon. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists).<br>Warning: Mistyped, will change in the next release to `<prefix_egggroups%`|
 
 Specific Player info
 ---
