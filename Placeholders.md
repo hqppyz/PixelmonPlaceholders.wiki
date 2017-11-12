@@ -62,7 +62,7 @@ Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |`<prefix>_drops_rare%`|Rare drops of the pixelmon|
 |`<prefix>_drops_optional1%`|First optional drops of the pixelmon|
 |`<prefix>_drops_optional2%`|Second optional drops of the pixelmon|
-|`<prefix>_egggroup%`|The egg groups of the pixelmon. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists).<br>Warning: Mistyped, will change in the next release to `<prefix>_egggroups%`|
+|`<prefix>_egggroups%`|The egg groups of the pixelmon. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 
 Specific Player info
 ---
@@ -117,7 +117,6 @@ Replace `<prefix>` with `%trainer_team_*SLOT*`
 |`<prefix>_friendship%`|The friendship level|
 |`<prefix>_ability%`|The ability|
 |`<prefix>_ball%`|The ball the pokémon was caught with|
-|`<prefix>_drops%`|Items that will drop on death (since it's caught it won't happen). This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 |`<prefix>_nature%`|The nature|
 
 You can also use all the pokédex info with this placeholder.
