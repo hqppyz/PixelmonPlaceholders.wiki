@@ -99,12 +99,14 @@ Replace `<prefix>` with `%trainer_team_*SLOT*`
 |`<prefix>_stats_ivs_spa%`|The Special Attack IVs|
 |`<prefix>_stats_ivs_spd%`|The Special Defence IVs|
 |`<prefix>_stats_ivs_spe%`|The Speed IVs|
+|`<prefix>_stats_ivs_totalpercentage%`|The Total Percentage of IVs|
 |`<prefix>_stats_evs_hp%`|The HP EVs|
 |`<prefix>_stats_evs_atk%`|The Attack EVs|
 |`<prefix>_stats_evs_def%`|The Defence EVs|
 |`<prefix>_stats_evs_spa%`|The Special Attack EVs|
 |`<prefix>_stats_evs_spd%`|The Special Defence EVs|
 |`<prefix>_stats_evs_spe%`|The Speed EVs|
+|`<prefix>_stats_evs_totalpercentage%`|The Total Percentage of EVs|
 |`<prefix>_helditem%`|The held item|
 |`<prefix>_pos_x%`|The X position|
 |`<prefix>_pos_y%`|The Y position|
@@ -118,6 +120,15 @@ Replace `<prefix>` with `%trainer_team_*SLOT*`
 |`<prefix>_ability%`|The ability|
 |`<prefix>_ball%`|The ball the pokémon was caught with|
 |`<prefix>_nature%`|The nature|
+|`<prefix>_form%`|The form|
+|`<prefix>_growth%`|The size|
+|`<prefix>_hiddenpower%`|The hiddenpower|
+|`<prefix>_texturelocation%`|The Sprite ID|
+|`<prefix>_customtexture%`|The Custom Texture Name|
+|`<prefix>__aura%`|The Aura *Note: Requires [EntityParticles](https://ore.spongepowered.org/RandomByte/EntityParticles)|
+|`<prefix>_shiny%`|True/False statement to determine if pokemon is shiny or not|
+|`<prefix>__extraspecs_unbreedable%`|True/False statement to determine if pokemon is breedable or not|
+|`<prefix>__extraspecs_untradeable%`|True/False statement to determine if pokemon is tradeable or not|
 
 You can also use all the pokédex info with this placeholder.
 For example `%trainer_team_1_abilities%` or `%trainer_team_1_evolutions%`
