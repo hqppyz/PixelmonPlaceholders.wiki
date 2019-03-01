@@ -1,11 +1,11 @@
-General Pixelmon info
+Pixelmon info
 ---
 |Placeholder|info|
 |---|---|
 |`%pixelmon_dexsize%`|The implemented pixelmon count|
 |`%pixelmon_dexsizeall%`|Count of all the pixelmon, even the unimplemented|
 
-General Pokémon info
+Pokédex info
 ---
 Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 <br>Example: `%pokedex_Bulbasaur` or `%pokedex_1`
@@ -64,7 +64,7 @@ Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |`<prefix>_drops_optional2%`|Second optional drops of the pixelmon|
 |`<prefix>_egggroups%`|The egg groups of the pixelmon. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 
-Specific Player info
+Trainer (Player) info
 ---
 |Placeholder|info|
 |---|---|
@@ -76,10 +76,10 @@ Specific Player info
 |`%trainer_wlratio%`|Ratio of the wins and losses.<br>1.00 if you never had a battle against another player.
 |`%trainer_balance%`|Balance directly from Pixelmon.<br>If you have [Economy Bridge](http://pixelmonmod.com/wiki/index.php?title=Sponge_Economy) installed it is the same as the Sponge's one.
 
-Team's member info
+Trainer's party info
 ---
-Replace `<prefix>` with `%trainer_team_*SLOT*`
-<br>Example: `%trainer_team_1` that will take the pokémon on the first spot.
+Replace `<prefix>` with `%party_*SLOT*`
+<br>Example: `%party_1` that would get the pokémon on the first spot.
 
 |Placeholder|info|
 |---|---|
@@ -123,12 +123,11 @@ Replace `<prefix>` with `%trainer_team_*SLOT*`
 |`<prefix>_form%`|The form|
 |`<prefix>_growth%`|The size|
 |`<prefix>_hiddenpower%`|The hiddenpower|
-|`<prefix>_texturelocation%`|The Sprite ID|
-|`<prefix>_customtexture%`|The Custom Texture Name|
-|`<prefix>__aura%`|The Aura *Note: Requires [EntityParticles](https://ore.spongepowered.org/RandomByte/EntityParticles)|
+|`<prefix>_texturelocation%`|The sprite location|
+|`<prefix>_customtexture%`|The custom texture name (if any)|
+|`<prefix>_aura%`|The Aura *Note: Requires [EntityParticles](https://ore.spongepowered.org/RandomByte/EntityParticles)|
 |`<prefix>_shiny%`|True/False statement to determine if pokemon is shiny or not|
-|`<prefix>__extraspecs_unbreedable%`|True/False statement to determine if pokemon is breedable or not|
-|`<prefix>__extraspecs_untradeable%`|True/False statement to determine if pokemon is tradeable or not|
+|`<prefix>_extraspecs_<extraspec>%`|Returns a boolean based on the pokémon's extraspec value. Example: `<prefix>_extraspecs_unbreedable%` returns `true` if the pokémon is not breedable. `<prefix>_extraspecs_untradeable%` returns `true` if the pokémon is not tradeable.|
 
-You can also use all the pokédex info with this placeholder.
+You can also use all the [pokédex info](#pokédex-info) with this placeholder.
 For example `%trainer_team_1_abilities%` or `%trainer_team_1_evolutions%`
