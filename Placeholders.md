@@ -118,6 +118,7 @@ Replace `<prefix>` with `%party_*SLOT*`
 |`<prefix>_moveset_4%`|The fourth attack|
 |`<prefix>_friendship%`|The friendship level|
 |`<prefix>_ability%`|The ability|
+|`<prefix>_gender%`|The gender|
 |`<prefix>_ball%`|The ball the pokémon was caught with|
 |`<prefix>_nature%`|The nature|
 |`<prefix>_form%`|The form|
