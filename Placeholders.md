@@ -4,6 +4,7 @@ Pixelmon info
 |---|---|
 |`%pixelmon_dexsize%`|The implemented pixelmon count|
 |`%pixelmon_dexsizeall%`|Count of all the pixelmon, even the unimplemented|
+|`%pixelmon_nextlegendary%`|Time until next legendary attempt (in seconds)|
 
 Pokédex info
 ---
@@ -15,9 +16,9 @@ Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |`<prefix>_name%`|The name|
 |`<prefix>_catchrate%`|The [catch rate](http://pixelmonmod.com/wiki/index.php?title=Catch_rate)|
 |`<prefix>_nationalid%`|The dex entry|
-|`<prefix>_rarity_day%`|The chance for the pixelmon to spawn during the day|
-|`<prefix>_rarity_night%`|The chance for the pixelmon to spawn during the night|
-|`<prefix>_rarity_dawndusk%`|The chance for the pixelmon to spawn during the dawn dusk|
+|`<prefix>_rarity_day%`|The chance for the pixelmon to spawn during the day * Currently Not Working|
+|`<prefix>_rarity_night%`|The chance for the pixelmon to spawn during the night * Currently Not Working|
+|`<prefix>_rarity_dawndusk%`|The chance for the pixelmon to spawn during the dawn dusk * Currently Not Working|
 |`<prefix>_postevolutions%`|The evolutions. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 |`<prefix>_preevolutions%`|The preevolutions. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
 |`<prefix>_evolutions%`|Union of the evolutions and the preevolutions. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
@@ -63,6 +64,7 @@ Replace `<prefix>` with `%pokedex_*POKEMONNAME*` or `%pokedex_*DEXENTRY*`
 |`<prefix>_drops_optional1%`|First optional drops of the pixelmon|
 |`<prefix>_drops_optional2%`|Second optional drops of the pixelmon|
 |`<prefix>_egggroups%`|The egg groups of the pixelmon. This is a [list](https://github.com/happyzleaf/PixelmonPlaceholders/wiki/Lists)|
+|`<prefix>_eggsteps_needed%`|Amount of steps needed to hatch|
 
 Trainer (Player) info
 ---
@@ -124,6 +126,16 @@ Replace `<prefix>` with `%party_*SLOT*`
 |`<prefix>_form%`|The form|
 |`<prefix>_growth%`|The size|
 |`<prefix>_hiddenpower%`|The hiddenpower|
+|`<prefix>_mew_clones%`|# of times cloned|
+|`<prefix>_mew_clones_total%`|Total times allowed to be cloned|
+|`<prefix>_mew_clones_used%`|If mew has been cloned maximum allowed times (true/false)|
+|`<prefix>_laketrio_rubies%`|# of times drained|
+|`<prefix>_laketrio_rubies_total%`|Total times allowed to be drained|
+|`<prefix>_laketrio_rubies_used%`|If lakespirit has been drained maximum allowed times (true/false)|
+|`<prefix>_meltan_oressmelted_total%`|Amount of ore smelted|
+|`<prefix>_meltan_oressmelted_used%`|If any ore has been smelted (true/false)|
+|`<prefix>_eggsteps_current%`|Amount of steps already made|
+|`<prefix>_eggsteps_needed%`|Amount of steps needed to hatch|
 |`<prefix>_texturelocation%`|The sprite location|
 |`<prefix>_customtexture%`|The custom texture name (if any)|
 |`<prefix>_aura%`|The Aura *Note: Requires [EntityParticles](https://ore.spongepowered.org/RandomByte/EntityParticles)|
