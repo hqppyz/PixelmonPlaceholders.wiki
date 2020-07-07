@@ -143,4 +143,4 @@ Replace `<prefix>` with `%party_*SLOT*`
 |`<prefix>_extraspecs_<extraspec>%`|Returns a boolean based on the pokémon's extraspec value. Example: `<prefix>_extraspecs_unbreedable%` returns `true` if the pokémon is not breedable. `<prefix>_extraspecs_untradeable%` returns `true` if the pokémon is not tradeable.|
 
 You can also use all the [pokédex info](#pokédex-info) with this placeholder.
-For example `%trainer_team_1_abilities%` or `%trainer_team_1_evolutions%`
+For example `%party_1_abilities%` or `%party_1_evolutions%`
